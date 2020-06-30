@@ -9,6 +9,7 @@ type Document struct {
   StringField string
   IntegerSlice []int
 }
+```
 
 ```c
 {
