@@ -8,6 +8,9 @@ To keep the format simple and sane, it cannot deal with arbitrary data: data is 
 type Document struct {
   StringField string
   IntegerSlice []int
+  Embedded    struct {
+    Value float32
+  }
 }
 ```
 
@@ -24,5 +27,8 @@ type Document struct {
     3
     "4" // Not a string, but can be quoted.
   }
+
+  // Brackets are not always necessary to set a value in a struct.
+  Embedded.Value 123.456
 }
 ```
