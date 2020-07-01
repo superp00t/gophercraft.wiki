@@ -1,1 +1,1 @@
-Welcome to the gophercraft wiki!
+Welcome to Gophercraft, a free and open source MMORPG library.
