@@ -8,7 +8,7 @@ However, you are free to create and maintain your own fork however you like acco
 
 Gophercraft is first and foremost a **MULTI-PROTOCOL** core. Support for different protocol revisions is maintained through "Descriptors". Descriptors are simply different kinds of maps which resolve version differences.
 
-This makes development very sluggish at the start, but I think that it will in fact make future development even faster.
+This makes development very sluggish at the start, but I think that it will in fact make future development even faster. Improvements or changes in design can be implemented without breaking compatibility.
 
 ## Databases
 
