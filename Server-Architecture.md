@@ -6,4 +6,6 @@ The World Server (or Realm) manages the actual game experience you want to deliv
 
 ## Server Diagram
 
+This picture shows an example configuration of Gophercraft across different hosts and database backends.
+
 ![Server diagram](https://i.imgur.com/Caz3Fbe.png)
